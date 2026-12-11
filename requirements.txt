@@ -1,0 +1,6 @@
+numpy>=1.23
+pandas>=1.5
+scipy>=1.9
+pyarrow>=10   # only for Parquet input
+pytest>=7     # only for tests
+# torch>=2.0  # only for brace/losses.py (drop-in losses for the judge trainer)
